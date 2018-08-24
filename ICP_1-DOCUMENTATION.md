@@ -17,7 +17,7 @@
 
 * GITHUB DESKTOP
 
-
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/GITHUB%20DESKTOP.PNG?raw=true)
 
 * CREATELY
 
