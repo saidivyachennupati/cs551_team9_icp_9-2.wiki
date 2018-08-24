@@ -1,4 +1,8 @@
-Welcome to the cs551_team9_icp9-2
+## **NAME** ## ### - ### SAI DIVYA CHENNUPATI
+## CLASS ID - ### 7
+## AIM - ### TO INSTALL VARIOUS SOFTWARES LIKE GITHUB, CREATELY, ZENHUB, WEBSTORM etc..
+
+
 * GITHUB (linked with github desktop)
 
 
