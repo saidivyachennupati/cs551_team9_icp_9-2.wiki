@@ -11,3 +11,5 @@ Welcome to the cs551_team9_icp9-2
 * CREATELY
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/CREATELY%20%201.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/creately.PNG?raw=true)
