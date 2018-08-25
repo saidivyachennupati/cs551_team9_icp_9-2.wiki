@@ -81,9 +81,11 @@ Node.js is an open-source, cross-platform JavaScript run-time environment that e
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/ANDROID.PNG?raw=true)
 
-* ## REFERENCES
+* ## **REFERENCES**
   1) GOOGLE
-  2) CS5551-Tutorial 1
+  2) CS5551-Tutorial-1
+
+* ## My partners wiki page link 
 
 
 
