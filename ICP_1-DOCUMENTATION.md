@@ -52,7 +52,7 @@ ZenHub is agile project management within GitHub. Only with prior permission in 
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/webstorm.PNG?raw=true)
 
-* **BRACKETS**
+* **BRACKETS IDE**
 
 Brackets is an open-source code editor for HTML, CSS and JavaScript that's built in HTML, CSS and JavaScript.
 
