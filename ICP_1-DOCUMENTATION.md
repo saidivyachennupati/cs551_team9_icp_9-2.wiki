@@ -58,6 +58,7 @@ Brackets is an open-source code editor for HTML, CSS and JavaScript that's built
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/bracket.PNG?raw=true)
 
 * **IONIC**
+
   This platform is used for building apps  for mobile, web, desktop. Ionic is an app platform for web developers.
 
 
