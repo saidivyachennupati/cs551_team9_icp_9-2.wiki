@@ -1,10 +1,12 @@
-**NAME**     -  SAI DIVYA CHENNUPATI
+###  **NAME**     -  **SAI DIVYA CHENNUPATI**
 
 
-**CLASS ID** -  7
+###  **CLASS ID** -  7
 
 
-**AIM**      -  TO INSTALL VARIOUS SOFTWARES LIKE GITHUB, CREATELY, ZENHUB, WEBSTORM etc..
+###  **AIM**      -  Installation of various softwares like github, ionic, webstorm etc.., that we use in this course. 
+
+
 
 
 
