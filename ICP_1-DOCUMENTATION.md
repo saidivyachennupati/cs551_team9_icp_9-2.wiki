@@ -90,6 +90,8 @@ Node.js is an open-source, cross-platform JavaScript run-time environment that e
 
 * ## My partners wiki page link 
 
+https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP_9-1-DOCUMENTATION
+
 
 
 
