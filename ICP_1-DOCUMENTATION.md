@@ -75,6 +75,8 @@ Node.js is an open-source, cross-platform JavaScript run-time environment that e
 
 * **ANDROID STUDIO**
 
+    Android studio is an IDE (integrated development environment) used for google's android operating system. This is specially designed for Android development. 
+
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/androidstudio.PNG?raw=true)
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/ANDROID.PNG?raw=true)
