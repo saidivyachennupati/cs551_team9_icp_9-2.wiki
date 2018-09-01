@@ -8,13 +8,13 @@
 
 ## AIM - 
 
-                   To create a single page application using bootstrap framework.
+      To create a single page application using bootstrap framework.
 
-                   The task is divided into two subparts: 
+      The task is divided into two subparts: 
 
-                            1) The page should have two fields that takes state code. 
+             1) The page should have two fields that takes state code. 
 
-                            2) Passing those values and displaying weather details of the city for next 5 hours.
+             2) Passing those values and displaying weather details of the city for next 5 hours.
 
 ## TOOLS USED -
 
