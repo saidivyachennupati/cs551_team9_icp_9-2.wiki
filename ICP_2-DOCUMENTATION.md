@@ -29,6 +29,9 @@
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/snippet%201.PNG?raw=true)
 
 
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/snippet%202.PNG?raw=true)
+
+
 
 ## INPUTS FOR THE CODE - 
 
@@ -66,6 +69,7 @@
 
 ## MY PARTNERS WIKI PAGE LINK - 
 
+https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP-2
 
 
 
