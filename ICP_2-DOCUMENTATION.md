@@ -49,6 +49,8 @@
 1) GOOGLE
 2) https://www.w3schools.com/
 
+## MY PARTNERS WIKI PAGE LINK - 
+
 
 
 
