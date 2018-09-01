@@ -39,7 +39,7 @@
 
                2) City name
 
-## INPUT SCREENSHOTS
+## INPUT PAGE SCREENSHOT - 
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/tut%202%201.PNG?raw=true)
 
