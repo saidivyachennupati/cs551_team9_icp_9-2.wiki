@@ -16,7 +16,7 @@
 
            2) Passing those values and displaying weather details of the city for next 5 hours.
 
-## TOOLS USED -
+## APPLICATIONS USED -
 
                1) Angular js
 
@@ -46,10 +46,11 @@
 
 ## REFERENCES - 
 
-1) GOOGLE
+       1) GOOGLE
 
-2) CS5551_Tutorial2
-2) https://www.w3schools.com/
+       2) CS5551_Tutorial-2
+
+       3) https://www.w3schools.com/
 
 ## MY PARTNERS WIKI PAGE LINK - 
 
