@@ -1,1 +1,57 @@
-**###** Name** - ** SAI DIVYA CHENNUPATI****
+## NAME - SAI DIVYA CHENNUPATI
+
+## CLASS ID - 7
+
+## PARTNER NAME - NITEESHA KOTHINTI
+
+## PARTNER CLASS ID - 31
+
+## AIM - 
+
+                   To create a single page application using bootstrap framework.
+
+                   The task is divided into two subparts: 
+
+                            1) The page should have two fields that takes state code. 
+
+                            2) Passing those values and displaying weather details of the city for next 5 hours.
+
+## TOOLS USED -
+
+               1) Angular js
+
+               2) CSS
+
+               3) Html
+           
+## CODE -  
+
+## INPUTS FOR THE CODE - 
+
+               1) State code
+
+               2) City name
+
+## PROCEDURE - 
+
+1) A HTML page with corresponding input fields of state code and city name are created along with a login button (i.e display weather) 
+
+2) AngularJs is used for providing necessary operation for login button, so that the display operation is performed.
+
+3) There is a parameter called '$http', used for extracting data directly from the web through an Api which results in .json format, from which the required data is extracted.
+
+4) A functional parameter ng-repeat is used for a recursive operation, that enables us to display temperature for consecutive  5 hours.
+
+## OUTPUT - 
+
+## REFERENCES - 
+
+1) GOOGLE
+2) https://www.w3schools.com/
+
+
+
+
+
+
+
