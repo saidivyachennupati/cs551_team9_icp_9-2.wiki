@@ -32,6 +32,11 @@
 
                2) City name
 
+## INPUT SCREENSHOTS
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/tut%202%201.PNG?raw=true)
+
+
 ## PROCEDURE - 
 
 1) A HTML page with corresponding input fields of state code and city name are created along with a login button (i.e display weather) 
