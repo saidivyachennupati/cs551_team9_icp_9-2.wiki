@@ -26,6 +26,10 @@
            
 ## CODE -  
 
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/snippet%201.PNG?raw=true)
+
+
+
 ## INPUTS FOR THE CODE - 
 
                1) State code
