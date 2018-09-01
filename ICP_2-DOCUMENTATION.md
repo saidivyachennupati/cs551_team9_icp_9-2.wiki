@@ -49,6 +49,9 @@
 
 ## OUTPUT - 
 
+![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/tut%202%20out.PNG?raw=true)
+
+
 ## REFERENCES - 
 
        1) GOOGLE
