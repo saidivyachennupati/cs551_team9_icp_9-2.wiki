@@ -32,7 +32,7 @@
 
 ## OUTPUT SCREENSHOT -
 
-https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP3/DOCUMENTATION/output.PNG?raw=true
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP3/DOCUMENTATION/output.PNG?raw=true)
 
 ## CODE SCREENSHOT -
 
