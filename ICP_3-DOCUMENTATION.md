@@ -27,7 +27,9 @@
 
 
 
-## INPUT - 
+## INPUT SCREENSHOT - 
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/INPUT.PNG?raw=true)
 
+## OUTPUT SCREENSHOT
 
 
