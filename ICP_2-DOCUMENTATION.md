@@ -26,10 +26,10 @@
            
 ## CODE -  
 
-![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/snippet%201.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP2/snippet%201.PNG?raw=true)
 
 
-![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/snippet%202.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP2/snippet%202.PNG?raw=true)
 
 
 
@@ -41,7 +41,7 @@
 
 ## INPUT PAGE SCREENSHOT - 
 
-![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/tut%202%201.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP2/tut%202%201.PNG?raw=true)
 
 
 ## PROCEDURE - 
@@ -56,7 +56,7 @@
 
 ## OUTPUT - 
 
-![](https://github.com/saidivyachennupati/cs551_team9_icp9-2/blob/master/tut%202%20out.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP2/tut%202%20out.PNG?raw=true)
 
 
 ## REFERENCES - 
