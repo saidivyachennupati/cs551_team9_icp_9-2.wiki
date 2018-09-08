@@ -25,3 +25,9 @@
 1. Using nutritionix, we created an account to generate corresponding appID and appkey.
 
 
+
+
+## INPUT - 
+
+
+
