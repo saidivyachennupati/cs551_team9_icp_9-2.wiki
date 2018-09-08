@@ -50,8 +50,9 @@
 2. https://www.w3schools.com/
 3. CS551-tutorial_3
 
-MY PARTNERS WIKI LINK - 
+## MY PARTNERS WIKI LINK - 
 
+https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP-3
 
 
 
