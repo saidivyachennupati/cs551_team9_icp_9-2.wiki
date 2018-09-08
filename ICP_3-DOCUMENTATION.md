@@ -23,8 +23,7 @@
 ## APPROACH - 
 
 1. Using nutritionix, we created an account to generate corresponding appID and appkey.
-
-
+2. Using IBM watson, we generated username and password which are used to convert text to speech.
 
 
 ## INPUT SCREENSHOT - 
@@ -38,6 +37,12 @@
 ## CODE SCREENSHOT -
 
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/code%201.PNG?raw=true)
+
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/code%202.PNG?raw=true)
+
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/code%203.PNG?raw=true)
 
 
 
