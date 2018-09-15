@@ -19,10 +19,23 @@
      5. The translated text is displayed and a logout button is kept with which the application is exited.
 
 ## INPUT SCREENSHOT -
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/input.PNG?raw=true)
 ## OUTPUT SCREENSHOT -
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/output.PNG?raw=true)
 ## CODE SCREENSHOT -
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%201.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%202.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%203.PNG?raw=true)
+
+
 ## REFERENCES -
+
+   1. Google
+   2. CS551-tutorial_4
+
 ## MY PARTNERS WIKI LINK -
 
+https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP-4
 
 
