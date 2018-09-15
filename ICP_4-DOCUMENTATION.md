@@ -20,14 +20,13 @@
 
 ## INPUT SCREENSHOT -
 
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/input.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP4/Documentation/input.PNG?raw=true)
 ## OUTPUT SCREENSHOT -
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/output.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP4/Documentation/output.PNG?raw=true)
 ## CODE SCREENSHOT -
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%201.PNG?raw=true)
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%202.PNG?raw=true)
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/login%203.PNG?raw=true)
-
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP4/Documentation/login%201.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP4/Documentation/login%202.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP4/Documentation/login%203.PNG?raw=true)
 
 ## REFERENCES -
 
