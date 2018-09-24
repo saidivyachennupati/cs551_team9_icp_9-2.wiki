@@ -11,7 +11,7 @@
      1. Android Studio
      2. Github Desktop
 ## SYNTAX USED FOR GETTING API KEY - 
-![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/added.PNG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/key%20creation.PNG?raw=true)
     
 ## CODE SCREENSHOT -
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/code%201.PNG?raw=true)
