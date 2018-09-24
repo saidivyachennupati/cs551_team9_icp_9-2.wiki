@@ -11,12 +11,8 @@
      1. Android Studio
      2. Github Desktop
 ## SYNTAX USED FOR GETTING API KEY - 
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/added.PNG?raw=true)
     
-   <meta-data
-        android:name="com.google.android.geo.API_KEY"
-        android:value="YOUR_API_KEY"/>
-    
-
 ## CODE SCREENSHOT -
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/code%201.PNG?raw=true)
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/CODE%202.PNG?raw=true)
