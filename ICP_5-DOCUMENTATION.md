@@ -4,8 +4,8 @@
 ## PARTNER CLASS ID - 31
 ## AIM -
 
-     To modify the MyMapsActivity class to display user’s current location with a marker on the map along with coordinate 
-     details (lat,long).
+     To create an app that displays user’s current location with a marker on the map along with their corresponding 
+     latitudes and longitudes.
 ## TOOLS USED -
 
      1. Android Studio
