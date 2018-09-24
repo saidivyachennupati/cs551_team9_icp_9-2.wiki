@@ -10,6 +10,12 @@
 
      1. Android Studio
      2. Github Desktop
+## SYNTAX USED FOR GETTING API KEY - 
+    
+   <meta-data
+        android:name="com.google.android.geo.API_KEY"
+        android:value="YOUR_API_KEY"/>
+    
 
 ## CODE SCREENSHOT -
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/code%201.PNG?raw=true)
@@ -23,6 +29,7 @@
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/output.jpg?raw=true)
 
 ## YOUTUBE LINK - https://youtu.be/rusRr1mS-ks
+
 ## REFERENCES -
     1. https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
     2. CS551-tutorial_5
