@@ -10,8 +10,6 @@
 
      1. Android Studio
      2. Github Desktop
-## APPROACH -
-
 
 ## CODE SCREENSHOT -
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/code%201.PNG?raw=true)
@@ -22,9 +20,14 @@
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/api%20key.PNG?raw=true)
 
 ## OUTPUT SCREENSHOT -
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP5/Documentation/output.jpg?raw=true)
 
 ## YOUTUBE LINK - https://youtu.be/rusRr1mS-ks
 ## REFERENCES -
-## MY PARTNERS WIKI LINK -
+    1. https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+    2. CS551-tutorial_5
+    3. Google
+## MY PARTNERS WIKI LINK - 
+https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP-5
 
      
