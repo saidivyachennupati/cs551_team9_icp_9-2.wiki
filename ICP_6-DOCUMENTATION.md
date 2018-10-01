@@ -30,6 +30,9 @@ When the given input credentials are incorrect
 ## REGISTER PAGE:
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP6/DOCUMENTATION/register%20page.JPG?raw=true)
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP6/DOCUMENTATION/registration%20done.JPG?raw=true)
+## CODE SCREENSHOTS:
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP6/DOCUMENTATION/LOGIN%20PAGE.JPG?raw=true)
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP6/DOCUMENTATION/REGISTER%20PAGE%20CODE.JPG?raw=true)
 ## YOUTUBE VIDEO LINK:
 https://youtu.be/kaSJrlMnJjY
 (if you cannot here any audio for this video, please plugin your earphones.)
