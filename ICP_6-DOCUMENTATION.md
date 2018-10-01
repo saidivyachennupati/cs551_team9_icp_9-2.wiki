@@ -40,7 +40,8 @@ https://youtu.be/kaSJrlMnJjY
 1. GOOGLE
 2. https://ionicframework.com/docs/developer-resources/#
 3. https://youtu.be/_ycllr8JAyg
-MY PARTNERS WIKI LINK:
+
+## MY PARTNERS WIKI LINK:
 https://github.com/Niteesha97/CS551_team_ICP_9-2/wiki/ICP-6
 
 
