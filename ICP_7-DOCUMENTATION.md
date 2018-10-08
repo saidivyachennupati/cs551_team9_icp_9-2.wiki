@@ -10,6 +10,17 @@
  1. Command prompt
  2. Brackets IDE
  3. Ionic Devapp
+## COMMAND PROMPT - 
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/cmdprmpt.JPG?raw=true)
 ## CODE SCREENSHOT -
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/code%201.JPG?raw=true)
 ![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/code%202.JPG?raw=true)
+
+## OUTPUT SCREENSHOT - 
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/firebase%20output.JPG?raw=true)
+## OUTPUT USING APP - 
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/APP%201.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/APP%202.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/cs551_team9_icp_9-2/blob/master/ICP7/Documentation/APP3.jpg?raw=true)
